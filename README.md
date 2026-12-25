@@ -58,3 +58,5 @@ POST /api/contact — save a contact message. JSON body: { "name": "...", "email
 There is intentionally no public endpoint to read contact messages or delete projects. Add authentication before creating any admin dashboard or exposing project-management actions publicly.
 Phone-only workflow
 You can keep this ZIP on your phone and use a browser-based coding/deployment service, but initial setup of GitHub, Atlas and the hosting service may be awkward on a small screen. The ZIP itself is the source project; it is not a deployed website. You still need to configure the database connection and deploy it to obtain a live URL.
+live link 
+https://manasvini1107.github.io/personal-portfolio-/
